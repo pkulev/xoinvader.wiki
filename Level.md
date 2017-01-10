@@ -7,7 +7,7 @@ Speed of background scrolling is a powerful tool, which can set general pace of 
 * Lesser enemies, coming in waves, with pre-defined attack and movement patterns.
 * Boss (one or more), with a number of attack-movement patterns and so on.
 * Suggestion (for future): message box with text, used for advancing through the story, or declaring level name at start, final score at end and so on.
-* Different pick-ups, appearing on the screen or dropping from defaeted enemies.
+* Different pick-ups, appearing on the screen or dropping from defeated enemies.
 
 ### From technical point of view
 Level is a list of events spanning in time in some manner.
