@@ -1,6 +1,6 @@
 # Level
 
-## From the gameplay point of view, level consists of following elements:
+### From the gameplay point of view, level consists of following elements:
 * Background, which scrolls from top to bottom, representing player craft's movement.
 Speed of background scrolling is a powerful tool, which can set general pace of the gameplay.
 * Music themes, which start and finish at certain points of the level.
@@ -9,9 +9,10 @@ Speed of background scrolling is a powerful tool, which can set general pace of 
 * Suggestion (for future): message box with text, used for advancing through the story, or declaring level name at start, final score at end and so on.
 * Different pick-ups, appearing on the screen or dropping from defaeted enemies.
 
-## From technical point of view
+### From technical point of view
 Level is a list of events spanning in time in some manner.
 Events may be strictly sequential, or they can relate to each other in some manner, if level has some branching, and may have quite complex logical relationships in general.
+
 Examples of events:
 * Enemy wave starts
 * Musical theme changes
