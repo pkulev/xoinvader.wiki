@@ -6,4 +6,4 @@
 
 [Level](level)
 
-[Game loop and object system](https://github.com/pkulev/xoinvader/wiki/Game-loop-and-object-system)
+[Game loop](IOLoop)
