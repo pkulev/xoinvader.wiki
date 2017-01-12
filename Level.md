@@ -62,6 +62,7 @@ A list, or again a bunch of class fields which are initialized at level loading 
 #### Classes info
 
 **Event Classes**
+
 Interface Methods:
 * `__next__` - actual workload, all level logic, varying from type to type
  
@@ -78,6 +79,7 @@ Message event's `handle` method should schedule message box appearence and proce
 Background advance event changes current background speed, or changes loop, or whatever.
 
 **Level Classes**
+
 Interface methods:
 * `load` -- loads and inits concrete resources.
 * `start` -- entry point, which is called by LevelPlayer at the start of playback. Must return the first Event of the level.
@@ -92,6 +94,7 @@ Methods:
 * Event handlers. Since many events must know about particular resources, e.g. logic branching event, which may launch one or other enemy wave depending of user choise, their code must have access to them. 
 
 **Level Player**
+
 Interface methods:
 * `load` -- loads level, which must be already initialized.
 * `start` -- starts level from the beginning, purging the `EventQueue` and resetting all events to pristine state, and calling `start` method of the Level, which returns first events to be places in the Queue.
