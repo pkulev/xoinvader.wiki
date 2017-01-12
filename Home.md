@@ -7,3 +7,5 @@
 [Level](level)
 
 [Game loop](IOLoop)
+
+[Renderer](Renderer)
