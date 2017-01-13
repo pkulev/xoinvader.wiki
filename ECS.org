@@ -1,0 +1,15 @@
+* Abstract
+Pshoo pshoo its complicated shit
+
+* Design
+
+** Entity
+
+** Component
+
+** System
+
+** Relations
+
+* Implementation
+Very difficult oaa oaa.
