@@ -1,7 +1,7 @@
 # Level
 
 ### From the gameplay point of view, level consists of following elements:
-* Background, which scrolls from top to bottom, representing player craft's movement.
+* [Background], which scrolls from top to bottom, representing player craft's movement.
 Speed of background scrolling is a powerful tool, which can set general pace of the gameplay.
 * Music themes, which start and finish at certain points of the level.
 * Lesser enemies, coming in waves, with pre-defined attack and movement patterns.
@@ -18,7 +18,7 @@ Examples of events:
 * Enemy wave starts
 * Musical theme changes
 * Level ends (due to player death or to successful finish)
-* Background advance (since e.g. boss fights may vary in length, background must have a way to skip/warp/loop)
+* [Background] advance (since e.g. boss fights may vary in length, background must have a way to skip/warp/loop)
 * Change of background scrolling speed (in fact, a special case of previous point)
 * Some message appears and awaits for user confirmation
 * Pick-up appears
