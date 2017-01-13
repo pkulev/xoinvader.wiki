@@ -1,7 +1,7 @@
 # Level
 
 ### From the gameplay point of view, level consists of following elements:
-* [Background], which scrolls from top to bottom, representing player craft's movement.
+* [[Background]], which scrolls from top to bottom, representing player craft's movement.
 Speed of background scrolling is a powerful tool, which can set general pace of the gameplay.
 * Music themes, which start and finish at certain points of the level.
 * Lesser enemies, coming in waves, with pre-defined attack and movement patterns.
