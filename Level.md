@@ -18,7 +18,7 @@ Examples of events:
 * Enemy wave starts
 * Musical theme changes
 * Level ends (due to player death or to successful finish)
-* [Background] advance (since e.g. boss fights may vary in length, background must have a way to skip/warp/loop)
+* [[Background]] advance (since e.g. boss fights may vary in length, background must have a way to skip/warp/loop)
 * Change of background scrolling speed (in fact, a special case of previous point)
 * Some message appears and awaits for user confirmation
 * Pick-up appears
@@ -27,7 +27,7 @@ Examples of event relationship:
 * Boss fight starts after enemy wave has ended
 * Level ends after final boss fight
 * Music theme changes after sevaral waves have passed
-* Background changes after user have read through messagebox series, in which we told sad story of our craft pilot
+* [[Background]] changes after user have read through messagebox series, in which we told sad story of our craft pilot
 * Pick-up drops out of defeated enemy
 * Pick-up scrolls down from the top after wave/boss have been successfully cleared
 
@@ -76,7 +76,7 @@ In case of delay event, it just spawns timer which hogs event processor and forb
 
 Message event's `handle` method should schedule message box appearence and process keyboard events, and update message box's contents accordingly.
 
-Background advance event changes current background speed, or changes loop, or whatever.
+[[Background]] advance event changes current background speed, or changes loop, or whatever.
 
 **Level Classes**
 
