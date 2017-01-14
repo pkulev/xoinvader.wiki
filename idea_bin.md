@@ -1,1 +1,0 @@
-[Entity-Component-System as approach to development of game engines](ECS)
