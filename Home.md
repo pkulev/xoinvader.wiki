@@ -9,3 +9,5 @@
 [Game loop](IOLoop)
 
 [Renderer](Renderer)
+
+[Background](Background)
