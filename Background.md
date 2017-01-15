@@ -15,8 +15,8 @@ Implements `update` method, which updates current position of the BG scroll, tak
 Background may be generated procedurally, filled by hardcoded data, or loaded from a file.
 
 ## BG file
-Syntax is the following: chunks are separated by lines containig the magic word `~-chunk-~`, followed by chunk name. First chunk in the file might not have this line at the start. Line length may vary, chunk length (in lines) may vary.
+Syntax is the following: chunks are separated by lines containig the magic word `~chunk~`, followed by chunk name. First chunk in the file might not have this line at the start. Line length may vary, chunk length (in lines) may vary.
 
-BG chunk loader reads this file and returns dict of name : lines structure.
+BG chunk loader reads this file and returns list of chunk objects.
 
 If the background is wider than the screen, then it's truncated. If it's narrower, no special action is required.
