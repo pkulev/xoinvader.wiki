@@ -4,6 +4,8 @@
 ***
 ### Components
 
+[Animation](Animation)
+
 [Level](level)
 
 [Game loop](IOLoop)
