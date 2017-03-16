@@ -18,11 +18,6 @@ Module *render* provides:
    + rendering algorithm:
        will be soon
 
-- *Renderer* singleton class (LEGACY)
-    Placed to global Settings dict and used for rendering bullets due to the lack of good object system.
-    + /add_object/ (Renderable): adds object to inner list of objects
-    + /render_all/ (None): traverses list of objects and renders each like /render_objects/ separate function
-
 
 * Planned design
 will be soon
